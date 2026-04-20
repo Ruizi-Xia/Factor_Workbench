@@ -1,0 +1,19 @@
+{
+  "input_file": "/Users/serexx/Factor_Workbench_Demo/data/input/sample_factor_data.csv",
+  "selected_factors": [
+    "6-Mo Momentum %",
+    "ROE using 9/30 Data",
+    "Book/Price"
+  ],
+  "start_year": 2020,
+  "end_year": 2023,
+  "initial_aum": 100000.0,
+  "final_value": 134452.93703703705,
+  "sharpe_portfolio": 2.26765924236804,
+  "sharpe_benchmark": 0.27908163588731727,
+  "information_ratio": -0.017895873027558046,
+  "portfolio_beta": -0.001085479609510625,
+  "max_drawdown_portfolio": 0.0,
+  "max_drawdown_benchmark": -0.23509999999999992,
+  "win_rate": 0.3333333333333333
+}

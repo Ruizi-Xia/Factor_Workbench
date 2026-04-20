@@ -1,0 +1,4 @@
+year,portfolio_return_pct,benchmark_return_pct,growth_benchmark_return_pct,value_benchmark_return_pct,win_vs_benchmark
+2021,11.333333333333332,47.67,33.28,63.93,False
+2022,12.166666666666664,-23.51,-29.270000000000003,-17.69,True
+2023,7.666666666666668,8.94,9.58,7.84,False
